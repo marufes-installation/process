@@ -3,11 +3,9 @@
   box-sizing: border-box;
 }
 .image-42 {
-  .image-40 {
     width: 100%;          /* 画面幅に合わせて拡大縮小 */
     height: auto;         /* アスペクト比維持 */
     position: relative;   /* 絶対配置を解除 */
     object-fit: cover;    /* 縦横比を維持しつつ拡大縮小 */
     display: block;       /* 余白防止 */
-  }
 }
